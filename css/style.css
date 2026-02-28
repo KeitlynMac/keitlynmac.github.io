@@ -1,0 +1,13 @@
+/* css/style.css */
+/* Aquí podemos agregar animaciones personalizadas o estilos globales en el futuro */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
